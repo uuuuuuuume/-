@@ -1,1 +1,35 @@
-うめの
+import { Card, CardContent } from "@/components/ui/card";
+import { motion } from "framer-motion";
+
+export default function ProfilePage() {
+  return (
+    <div className="min-h-screen bg-pink-50 flex items-center justify-center p-6">
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6 }}
+      >
+        <Card className="w-96 rounded-2xl shadow-lg bg-white">
+          <CardContent className="p-6 text-center">
+            <h1 className="text-2xl font-bold text-pink-500 mb-2">
+              うめの
+            </h1>
+            <p className="text-gray-600 mb-4">
+              はじめまして！高校生のうめのです 🌸
+            </p>
+
+            <div className="text-left space-y-3 text-sm">
+              <p>📚 勉強や新しいことに挑戦中！</p>
+              <p>🌍 英語や社会問題に興味があります</p>
+              <p>💭 将来は人の役に立つ仕事がしたいです</p>
+            </div>
+
+            <p className="mt-4 text-gray-500 text-sm">
+              まだまだ成長中ですが、よろしくお願いします！✨
+            </p>
+          </CardContent>
+        </Card>
+      </motion.div>
+    </div>
+  );
+}
